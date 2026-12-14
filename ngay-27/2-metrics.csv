@@ -1,1 +1,8 @@
 id,tier,name,definition,not_counted,formula,cadence,owner,predicts,threshold,red_action
+L1,leading,Kích hoạt tuần đầu,% trung tâm mới chấm ≥ 30 bài thật trong 14 ngày kể từ khi ký,"Bài mẫu, bài thử hệ thống, tài khoản nội bộ",TT chấm ≥ 30 bài ÷ TT mới trong tháng,Hằng tháng,PM,G1 · trễ 4–8 tuần,Xanh ≥ 80% · Vàng 60–79% · Đỏ < 60%,
+L2,leading,Chi phí AI mỗi bài,Tổng chi phí gọi API + kiểm tra ÷ tổng bài chấm trong tuần,"Bài lỗi hệ thống, bài chấm lại do bug",Tổng chi phí AI tuần ÷ tổng bài chấm tuần,Hằng tuần,Kỹ sư,G2 · trễ 1–2 tuần,Xanh ≤ 1.800đ · Vàng 1.801–2.100đ · Đỏ > 2.100đ,
+O1,operating,Bài chấm mỗi TT mỗi tuần,Trung bình số bài chấm / trung tâm / tuần trên các TT đang trả tiền,"Bài mẫu, tài khoản nội bộ, TT chưa kích hoạt",Tổng bài chấm tuần ÷ số TT đang trả tiền,Hằng tuần,PM,G1 · trễ 2–4 tuần,Xanh ≥ 120 · Vàng 80–119 · Đỏ < 80,
+O2,operating,Tỷ lệ TT dùng nặng,% trung tâm vượt gói 600 bài/tháng,TT chưa đủ 1 tháng,TT chấm > 600 bài/tháng ÷ tổng TT trả tiền,Hằng tháng,PM,G2 · trễ 1 tháng,TỰ ĐO: chưa có mốc,
+O3,operating,Tỷ lệ sửa lại,% bài mà giáo viên sửa điểm hoặc nhận xét AI đã chấm,Bài chấm lại do bug hệ thống,Bài bị GV sửa ÷ tổng bài chấm tuần,Hằng tuần,PM,G1 · trễ 4–8 tuần,TỰ ĐO: chưa có mốc,
+G1,lagging,Tỷ lệ rời bỏ tháng,% trung tâm huỷ hoặc không gia hạn trong tháng,TT trong giai đoạn thử miễn phí,TT huỷ trong tháng ÷ TT đầu tháng,Hằng tháng,Sales,,Xanh ≤ 5% · Vàng 5.1–6% · Đỏ > 6%,
+G2,lagging,Biên gộp sau chia đối tác,(Doanh thu − chi phí AI − chia đối tác) ÷ doanh thu theo tháng,"Doanh thu từ phí setup, hoàn tiền",(DT − chi phí AI − chia ĐT) ÷ DT,Hằng tháng,Tài chính,,Xanh ≥ 60% · Vàng 50–59% · Đỏ < 50%,
