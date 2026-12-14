@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Kích hoạt tuần đầu, hiện 73,3% (giả định 11/15 TT), VÀNG
+- Luật chạy đầu tiên: Luật 4, vì G1 (churn) giả định = 6,7% vượt ngưỡng đỏ 6% trong tháng đầu trên 15 trung tâm (≥ 10)
+- Tôi sẽ KHÔNG: giảm giá gói để giữ khách sắp rời — giảm giá kéo biên gộp xuống và tạo tiền lệ xấu (vế KHÔNG THÌ Luật 4)
